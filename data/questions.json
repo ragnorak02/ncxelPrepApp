@@ -1,0 +1,552 @@
+[
+  {
+    "id": "safe-001",
+    "stem": "A nurse is caring for a client who has been placed in contact isolation precautions. Which action by the nurse demonstrates correct technique?",
+    "options": [
+      {"key": "A", "text": "Donning gloves and a gown before entering the room"},
+      {"key": "B", "text": "Wearing only gloves when providing direct care"},
+      {"key": "C", "text": "Removing personal protective equipment in the hallway"},
+      {"key": "D", "text": "Using the same gown for multiple entries into the room"}
+    ],
+    "correctKey": "A",
+    "rationales": {
+      "correct": "Contact isolation requires the nurse to don gloves and a gown before entering the client's room to prevent transmission of organisms through direct or indirect contact. This protects both the nurse and other clients from potential cross-contamination.",
+      "wrongByKey": {
+        "B": "Wearing only gloves is insufficient for contact isolation. A gown is also required because contact with body surfaces, environmental surfaces, or items in the room can transfer infectious organisms to the nurse's clothing.",
+        "C": "PPE should be removed inside the client's room, not in the hallway, to prevent contaminating the environment outside the isolation room. The only exception is the respirator in airborne precautions, which is removed outside the room.",
+        "D": "A fresh gown must be used for each entry into the isolation room. Reusing a gown can lead to cross-contamination, as the gown may carry organisms from the previous visit."
+      }
+    },
+    "category": "Safe and Effective Care Environment",
+    "difficulty": 1,
+    "topics": ["infection control", "isolation precautions"]
+  },
+  {
+    "id": "safe-002",
+    "stem": "A nurse is delegating tasks to unlicensed assistive personnel (UAP). Which task is appropriate for the nurse to delegate?",
+    "options": [
+      {"key": "A", "text": "Teaching a client how to use an incentive spirometer"},
+      {"key": "B", "text": "Obtaining vital signs on a stable postoperative client"},
+      {"key": "C", "text": "Assessing a wound for signs of infection"},
+      {"key": "D", "text": "Developing the nursing care plan for a newly admitted client"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "Obtaining vital signs on a stable client is a routine, predictable task that falls within the scope of UAP practice. The client's condition is stable, and vital sign collection is a skill UAPs are trained to perform. The nurse remains responsible for interpreting the results.",
+      "wrongByKey": {
+        "A": "Teaching is a core nursing responsibility that requires professional clinical judgment to assess learning readiness, adapt instruction methods, and evaluate comprehension. This cannot be delegated to UAP.",
+        "C": "Assessment is an essential function of the registered nurse that requires clinical judgment and critical thinking. A UAP can observe and report findings, but the assessment itself must be performed by the nurse.",
+        "D": "Developing a care plan requires the nursing process, clinical decision-making, and professional knowledge. Care planning is a core RN responsibility that cannot be delegated."
+      }
+    },
+    "category": "Safe and Effective Care Environment",
+    "difficulty": 1,
+    "topics": ["delegation", "scope of practice"]
+  },
+  {
+    "id": "safe-003",
+    "stem": "A nurse receives a telephone prescription from a healthcare provider. Which action should the nurse take first?",
+    "options": [
+      {"key": "A", "text": "Administer the medication immediately"},
+      {"key": "B", "text": "Write down the prescription and read it back to the provider"},
+      {"key": "C", "text": "Ask another nurse to listen to the prescription"},
+      {"key": "D", "text": "Tell the provider to enter the order electronically first"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "The nurse should write down the telephone prescription and read it back to the provider to verify accuracy. This read-back process is a National Patient Safety Goal that reduces communication errors and ensures the correct medication, dose, route, and frequency are documented.",
+      "wrongByKey": {
+        "A": "Administering a medication immediately without first documenting and verifying the prescription can lead to medication errors. The nurse must first document and confirm the prescription details.",
+        "C": "While having a witness may be helpful in some facility policies, the priority action is to write down the order and read it back. Seeking a witness is not a universally required first step.",
+        "D": "In urgent situations, telephone prescriptions are acceptable. Insisting the provider enter the order electronically first could delay necessary treatment. The nurse should document the verbal order and have it cosigned later per facility policy."
+      }
+    },
+    "category": "Safe and Effective Care Environment",
+    "difficulty": 2,
+    "topics": ["communication", "safety"]
+  },
+  {
+    "id": "safe-004",
+    "stem": "A nurse is prioritizing care for four clients at the start of the shift. Which client should the nurse assess first?",
+    "options": [
+      {"key": "A", "text": "A client one day after knee replacement who reports pain at 4 out of 10"},
+      {"key": "B", "text": "A client with pneumonia whose oxygen saturation dropped from 95% to 88%"},
+      {"key": "C", "text": "A client with diabetes who is due for a scheduled blood glucose check"},
+      {"key": "D", "text": "A client awaiting discharge who needs medication teaching"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "A drop in oxygen saturation from 95% to 88% represents a significant change and potential respiratory compromise that requires immediate assessment. This client is showing signs of deterioration and is the highest priority based on the ABCs (Airway, Breathing, Circulation) framework.",
+      "wrongByKey": {
+        "A": "A pain level of 4 out of 10 on postoperative day one is expected and manageable. While pain should be addressed, it is not an urgent or emergent finding compared to respiratory compromise.",
+        "C": "A scheduled blood glucose check is important for diabetes management but is a predictable, routine task. It does not take priority over an acute change in respiratory status.",
+        "D": "Discharge teaching is important but not time-sensitive compared to a client experiencing an acute drop in oxygen saturation. Teaching can be planned around higher-priority needs."
+      }
+    },
+    "category": "Safe and Effective Care Environment",
+    "difficulty": 2,
+    "topics": ["prioritization", "ABCs"]
+  },
+  {
+    "id": "safe-005",
+    "stem": "A nurse discovers a medication error after administering the wrong dose to a client. What should the nurse do first?",
+    "options": [
+      {"key": "A", "text": "Complete an incident report immediately"},
+      {"key": "B", "text": "Assess the client for adverse effects"},
+      {"key": "C", "text": "Notify the nursing supervisor"},
+      {"key": "D", "text": "Document the error in the client's medical record narrative"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "The priority action is to assess the client for any adverse effects from the incorrect dose. Client safety comes first. The nurse must determine whether the error has caused harm and whether immediate interventions are needed to stabilize the client.",
+      "wrongByKey": {
+        "A": "An incident report should be completed, but it is not the first action. The nurse must first ensure the client is safe and assess for any adverse effects before completing documentation of the event.",
+        "C": "Notifying the supervisor is important but comes after assessing the client. The immediate priority is determining whether the client has been harmed and requires intervention.",
+        "D": "Documentation is necessary but should occur after the client has been assessed and any necessary interventions have been initiated. The nurse documents the facts of the event objectively."
+      }
+    },
+    "category": "Safe and Effective Care Environment",
+    "difficulty": 1,
+    "topics": ["medication safety", "error management"]
+  },
+  {
+    "id": "hp-001",
+    "stem": "A nurse is providing dietary education to a client newly diagnosed with hypertension. Which statement by the client indicates a need for further teaching?",
+    "options": [
+      {"key": "A", "text": "I should limit my sodium intake to less than 2,300 mg per day."},
+      {"key": "B", "text": "Eating potassium-rich foods like bananas may help lower my blood pressure."},
+      {"key": "C", "text": "I can eat as much canned soup as I want since it has vegetables."},
+      {"key": "D", "text": "I will try to follow the DASH diet plan."}
+    ],
+    "correctKey": "C",
+    "rationales": {
+      "correct": "Canned soups are typically very high in sodium, even when they contain vegetables. A client with hypertension should be aware that processed and canned foods are major sources of dietary sodium. This statement shows the client does not understand sodium-restricted dietary guidelines.",
+      "wrongByKey": {
+        "A": "Limiting sodium to less than 2,300 mg per day is consistent with general dietary guidelines for hypertension management. This demonstrates correct understanding.",
+        "B": "Potassium helps counterbalance the effects of sodium on blood pressure. Eating potassium-rich foods like bananas is a recommended dietary strategy, indicating correct understanding.",
+        "D": "The DASH (Dietary Approaches to Stop Hypertension) diet is an evidence-based eating plan proven to help reduce blood pressure. This statement shows correct understanding."
+      }
+    },
+    "category": "Health Promotion and Maintenance",
+    "difficulty": 1,
+    "topics": ["nutrition", "hypertension"]
+  },
+  {
+    "id": "hp-002",
+    "stem": "A nurse is conducting a well-child visit for a 12-month-old infant. Which developmental milestone should the nurse expect to observe?",
+    "options": [
+      {"key": "A", "text": "Speaking in complete three-word sentences"},
+      {"key": "B", "text": "Pulling to a standing position while holding furniture"},
+      {"key": "C", "text": "Riding a tricycle independently"},
+      {"key": "D", "text": "Tying shoelaces without assistance"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "At 12 months of age, a typically developing infant can pull to a standing position using furniture for support and may begin taking a few independent steps. This is an expected gross motor milestone for this age group.",
+      "wrongByKey": {
+        "A": "Speaking in three-word sentences is expected around 2 to 3 years of age. A 12-month-old typically says one to two recognizable words such as mama or dada.",
+        "C": "Riding a tricycle is a gross motor skill expected around 3 years of age. A 12-month-old has not yet developed the coordination or leg strength for this activity.",
+        "D": "Tying shoelaces is a fine motor skill that typically develops around 5 to 6 years of age. This is far beyond the developmental capacity of a 12-month-old."
+      }
+    },
+    "category": "Health Promotion and Maintenance",
+    "difficulty": 1,
+    "topics": ["growth and development", "pediatrics"]
+  },
+  {
+    "id": "hp-003",
+    "stem": "A nurse is providing anticipatory guidance to parents of a 6-month-old regarding injury prevention. Which instruction should the nurse include?",
+    "options": [
+      {"key": "A", "text": "Keep small objects and toys with detachable parts out of reach"},
+      {"key": "B", "text": "Allow the infant to swim independently in shallow water"},
+      {"key": "C", "text": "Place the infant to sleep in a prone position"},
+      {"key": "D", "text": "Start using a forward-facing car seat at this age"}
+    ],
+    "correctKey": "A",
+    "rationales": {
+      "correct": "At 6 months, infants explore objects by putting them in their mouths. Keeping small objects, coins, and toys with detachable parts out of reach prevents choking, which is a leading cause of injury and death in this age group.",
+      "wrongByKey": {
+        "B": "Infants should never be left unattended near any water. Infants can drown in as little as one inch of water. Constant direct supervision and appropriate barriers are required around all water sources.",
+        "C": "Infants should be placed on their backs to sleep (supine position), not prone. Prone sleeping increases the risk of sudden infant death syndrome (SIDS). The back-to-sleep campaign has significantly reduced SIDS rates.",
+        "D": "Current safety guidelines recommend rear-facing car seats until at least age 2 or until the child exceeds the height and weight limits of the rear-facing seat. At 6 months, the infant should remain rear-facing."
+      }
+    },
+    "category": "Health Promotion and Maintenance",
+    "difficulty": 1,
+    "topics": ["injury prevention", "pediatrics"]
+  },
+  {
+    "id": "hp-004",
+    "stem": "A nurse is educating a 45-year-old female client about recommended health screenings. Which screening should the nurse recommend?",
+    "options": [
+      {"key": "A", "text": "Colonoscopy beginning at age 55"},
+      {"key": "B", "text": "Mammography every one to two years"},
+      {"key": "C", "text": "Bone density scan starting now"},
+      {"key": "D", "text": "Discontinuing cervical cancer screening"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "Current guidelines recommend that women aged 40 to 49 discuss mammography screening with their provider, and most guidelines support screening every one to two years starting at age 40 or 45 depending on risk factors. At age 45, regular mammography is appropriate for breast cancer screening.",
+      "wrongByKey": {
+        "A": "Current guidelines recommend colorectal cancer screening beginning at age 45 for average-risk individuals. Waiting until 55 could delay detection of colorectal cancer.",
+        "C": "Bone density screening (DEXA scan) is generally recommended for women at age 65, or earlier only if risk factors such as fragility fractures, prolonged corticosteroid use, or low body weight are present. Age 45 alone is not an indication.",
+        "D": "Cervical cancer screening should continue for women aged 21 to 65. A 45-year-old should still receive Pap tests every 3 years or co-testing with HPV every 5 years. Discontinuation before age 65 is premature."
+      }
+    },
+    "category": "Health Promotion and Maintenance",
+    "difficulty": 2,
+    "topics": ["screening", "preventive care"]
+  },
+  {
+    "id": "hp-005",
+    "stem": "A nurse is teaching a client about modifiable risk factors for coronary artery disease. Which factor identified by the client is modifiable?",
+    "options": [
+      {"key": "A", "text": "Family history of heart disease"},
+      {"key": "B", "text": "Age over 65 years"},
+      {"key": "C", "text": "Cigarette smoking"},
+      {"key": "D", "text": "Male biological sex"}
+    ],
+    "correctKey": "C",
+    "rationales": {
+      "correct": "Cigarette smoking is a major modifiable risk factor for coronary artery disease. Smoking damages the endothelium of blood vessels, promotes atherosclerosis, and increases the risk of thrombosis. Smoking cessation significantly reduces cardiovascular risk.",
+      "wrongByKey": {
+        "A": "Family history of heart disease is a nonmodifiable risk factor. Genetic predisposition cannot be changed, although knowing family history helps guide preventive strategies.",
+        "B": "Age is a nonmodifiable risk factor. The risk of coronary artery disease increases with advancing age due to cumulative vascular changes and exposure to risk factors over time.",
+        "D": "Biological sex is a nonmodifiable risk factor. Males have a higher incidence of coronary artery disease at younger ages compared to females, though the risk equalizes after menopause."
+      }
+    },
+    "category": "Health Promotion and Maintenance",
+    "difficulty": 1,
+    "topics": ["cardiac risk factors", "health education"]
+  },
+  {
+    "id": "psy-001",
+    "stem": "A client in the emergency department states, 'I have no reason to go on living.' What is the nurse's priority response?",
+    "options": [
+      {"key": "A", "text": "Tell the client that things will get better soon"},
+      {"key": "B", "text": "Ask the client directly if they are thinking about suicide"},
+      {"key": "C", "text": "Leave the client alone to process their feelings"},
+      {"key": "D", "text": "Immediately administer an anxiolytic medication"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "When a client expresses hopelessness or suicidal ideation, the nurse should directly and nonjudgmentally ask about suicidal thoughts. Asking about suicide does not increase the risk; it opens communication, allows risk assessment, and helps the nurse determine appropriate safety interventions.",
+      "wrongByKey": {
+        "A": "Offering false reassurance such as 'things will get better' minimizes the client's feelings and does not address the potential for self-harm. It closes communication and can make the client feel unheard.",
+        "C": "Leaving a client alone who has expressed hopelessness is dangerous and contrary to suicide precaution protocols. The client needs continued observation and therapeutic engagement to ensure safety.",
+        "D": "Administering medication without a full assessment and provider prescription is not appropriate as an initial response. The priority is to assess the client's level of risk through direct questioning and therapeutic communication."
+      }
+    },
+    "category": "Psychosocial Integrity",
+    "difficulty": 1,
+    "topics": ["suicide prevention", "therapeutic communication"]
+  },
+  {
+    "id": "psy-002",
+    "stem": "A nurse is caring for a client who is experiencing auditory hallucinations. Which response by the nurse is most therapeutic?",
+    "options": [
+      {"key": "A", "text": "I understand that the voices are real to you. I do not hear them. Tell me what they are saying."},
+      {"key": "B", "text": "There are no voices. You are just imagining things."},
+      {"key": "C", "text": "You should try to ignore the voices completely."},
+      {"key": "D", "text": "I will turn on the television so the voices go away."}
+    ],
+    "correctKey": "A",
+    "rationales": {
+      "correct": "Acknowledging the client's experience while presenting reality is the therapeutic approach. Saying the voices are real to the client validates their experience without reinforcing the hallucination. Asking what the voices say helps assess for command hallucinations and potential danger.",
+      "wrongByKey": {
+        "B": "Telling the client they are imagining things is dismissive and nontherapeutic. It can damage trust and make the client reluctant to share experiences. The client perceives the voices as real.",
+        "C": "Telling a client to ignore hallucinations is not helpful because the client may not be able to do so. It also does not assess the content of the hallucinations, which is important for safety evaluation.",
+        "D": "Using environmental distractions may sometimes help, but it does not address the client's needs therapeutically. The nurse should first assess the hallucination's content and any associated safety risks before implementing distraction techniques."
+      }
+    },
+    "category": "Psychosocial Integrity",
+    "difficulty": 2,
+    "topics": ["hallucinations", "therapeutic communication"]
+  },
+  {
+    "id": "psy-003",
+    "stem": "A nurse is planning care for a client with major depressive disorder. Which intervention should be included in the care plan?",
+    "options": [
+      {"key": "A", "text": "Encouraging the client to make major life decisions to regain a sense of control"},
+      {"key": "B", "text": "Establishing a structured daily routine with achievable goals"},
+      {"key": "C", "text": "Isolating the client to reduce environmental stimulation"},
+      {"key": "D", "text": "Confronting the client about their negative thinking patterns immediately"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "A structured routine with small, achievable goals provides predictability and helps the client experience success, which can gradually improve mood and motivation. Structure reduces the overwhelming nature of decision-making that accompanies depression.",
+      "wrongByKey": {
+        "A": "Clients with depression should be advised to postpone major life decisions until their symptoms improve. Depression impairs judgment, concentration, and problem-solving, which can lead to regrettable decisions.",
+        "C": "Social isolation worsens depression. While reducing overwhelming stimulation may be helpful, the client should be encouraged to engage in social interactions and therapeutic activities to counteract withdrawal.",
+        "D": "Confrontation is not an appropriate initial intervention for depression. The therapeutic relationship must be established first. Cognitive approaches to addressing negative thinking should be introduced gradually and supportively."
+      }
+    },
+    "category": "Psychosocial Integrity",
+    "difficulty": 2,
+    "topics": ["depression", "care planning"]
+  },
+  {
+    "id": "psy-004",
+    "stem": "A nurse is using therapeutic communication with a client who is grieving the recent loss of a spouse. Which statement by the nurse is most appropriate?",
+    "options": [
+      {"key": "A", "text": "I know exactly how you feel. I lost my grandmother last year."},
+      {"key": "B", "text": "You should be thankful for the time you had together."},
+      {"key": "C", "text": "It must be very difficult. I am here to listen if you want to talk."},
+      {"key": "D", "text": "You need to stay strong for your children right now."}
+    ],
+    "correctKey": "C",
+    "rationales": {
+      "correct": "This response uses empathy and offers presence, which are key components of therapeutic communication. It acknowledges the client's pain without judgment and lets the client decide whether to share, respecting their autonomy in the grieving process.",
+      "wrongByKey": {
+        "A": "Sharing personal experiences shifts the focus from the client to the nurse and implies that all grief is the same. Each person's grief experience is unique, and comparing losses minimizes the client's individual pain.",
+        "B": "Telling a grieving client to be thankful dismisses their current emotional pain. This is a form of minimizing and can make the client feel guilty for grieving, which is a normal and necessary process.",
+        "D": "Telling a client to stay strong suppresses their emotional expression and imposes an expectation that can delay healthy grieving. The client should be supported in expressing their feelings, not pressured to suppress them."
+      }
+    },
+    "category": "Psychosocial Integrity",
+    "difficulty": 1,
+    "topics": ["grief", "therapeutic communication"]
+  },
+  {
+    "id": "psy-005",
+    "stem": "A nurse is caring for a client with generalized anxiety disorder who is exhibiting escalating agitation. Which intervention should the nurse implement first?",
+    "options": [
+      {"key": "A", "text": "Apply physical restraints for safety"},
+      {"key": "B", "text": "Speak in a calm, steady voice and guide the client to a quiet area"},
+      {"key": "C", "text": "Tell the client to calm down and stop overreacting"},
+      {"key": "D", "text": "Leave the client alone until the agitation subsides"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "Using a calm, steady voice and reducing environmental stimulation are first-line de-escalation interventions. A quiet environment decreases sensory input that contributes to anxiety, and the nurse's calm demeanor models emotional regulation for the client.",
+      "wrongByKey": {
+        "A": "Physical restraints are a last resort and should only be used when less restrictive interventions have failed and there is an imminent threat to safety. Restraints can increase agitation and anxiety and have associated physical and psychological risks.",
+        "C": "Telling a client to calm down or stop overreacting is dismissive and can escalate the situation. Anxiety is not something a client can simply will away. This response invalidates the client's experience.",
+        "D": "Leaving an agitated client alone can be unsafe and does not provide therapeutic support. The client needs the nurse's presence and guidance to manage the anxiety episode."
+      }
+    },
+    "category": "Psychosocial Integrity",
+    "difficulty": 1,
+    "topics": ["anxiety", "de-escalation"]
+  },
+  {
+    "id": "phys-001",
+    "stem": "A nurse is monitoring a client who had abdominal surgery 8 hours ago. Which finding should the nurse report to the healthcare provider immediately?",
+    "options": [
+      {"key": "A", "text": "Incisional pain rated 5 out of 10"},
+      {"key": "B", "text": "Urine output of 15 mL over the past 2 hours"},
+      {"key": "C", "text": "Temperature of 37.2 degrees Celsius orally"},
+      {"key": "D", "text": "Absent bowel sounds on auscultation"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "Minimum acceptable urine output is 30 mL per hour (0.5 mL/kg/hr) for an adult. A urine output of 15 mL over 2 hours (7.5 mL/hr) indicates possible hypovolemia, decreased renal perfusion, or renal impairment, which requires prompt medical evaluation in a postoperative client.",
+      "wrongByKey": {
+        "A": "Moderate pain at the incision site is expected 8 hours after abdominal surgery. A pain level of 5 out of 10 should be managed with prescribed analgesics but does not require immediate provider notification.",
+        "C": "A temperature of 37.2 degrees Celsius (99 degrees Fahrenheit) is within normal range. Mild temperature elevation in the first 24 hours after surgery is common and often related to the inflammatory response. Fever becomes concerning when it exceeds 38.3 degrees Celsius (101 degrees Fahrenheit).",
+        "D": "Absent bowel sounds are expected within the first 24 to 72 hours after abdominal surgery due to anesthesia effects and bowel manipulation. This is a normal postoperative finding and does not require immediate notification."
+      }
+    },
+    "category": "Physiological Integrity",
+    "difficulty": 2,
+    "topics": ["postoperative care", "fluid balance"]
+  },
+  {
+    "id": "phys-002",
+    "stem": "A nurse is caring for a client with heart failure who has gained 3 pounds overnight. Which action should the nurse take?",
+    "options": [
+      {"key": "A", "text": "Encourage the client to increase fluid intake"},
+      {"key": "B", "text": "Notify the healthcare provider of the weight gain"},
+      {"key": "C", "text": "Document the weight and recheck in 24 hours"},
+      {"key": "D", "text": "Administer a high-sodium snack to improve energy"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "A weight gain of 2 to 3 pounds overnight in a client with heart failure typically indicates fluid retention and worsening cardiac function. The healthcare provider should be notified to adjust diuretics or other medications to prevent pulmonary edema and further decompensation.",
+      "wrongByKey": {
+        "A": "Increasing fluid intake in a client with heart failure and signs of fluid retention would worsen the fluid overload, potentially leading to pulmonary edema. Clients with heart failure typically have fluid restrictions.",
+        "C": "Waiting 24 hours to recheck delays intervention for a significant clinical finding. A 3-pound overnight weight gain in heart failure is clinically significant and warrants immediate provider notification.",
+        "D": "Sodium promotes fluid retention, which is the exact problem in this situation. Heart failure clients require sodium-restricted diets to prevent worsening fluid overload and edema."
+      }
+    },
+    "category": "Physiological Integrity",
+    "difficulty": 2,
+    "topics": ["heart failure", "fluid management"]
+  },
+  {
+    "id": "phys-003",
+    "stem": "A nurse is caring for a client receiving a blood transfusion who develops chills, fever, and flank pain 15 minutes into the transfusion. What should the nurse do first?",
+    "options": [
+      {"key": "A", "text": "Slow the transfusion rate and continue monitoring"},
+      {"key": "B", "text": "Stop the transfusion and keep the intravenous line open with normal saline"},
+      {"key": "C", "text": "Administer acetaminophen for the fever"},
+      {"key": "D", "text": "Increase the transfusion rate to complete it faster"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "Chills, fever, and flank pain are signs of an acute hemolytic transfusion reaction, which is a medical emergency. The nurse must immediately stop the transfusion to prevent further infusion of incompatible blood. The IV line is kept open with normal saline to maintain venous access for emergency interventions.",
+      "wrongByKey": {
+        "A": "Slowing the rate and continuing the transfusion would continue exposing the client to potentially incompatible blood, worsening the reaction. The transfusion must be stopped completely.",
+        "C": "Administering acetaminophen does not address the underlying cause. These symptoms suggest a hemolytic reaction, not a simple febrile response. The transfusion must be stopped before any other interventions.",
+        "D": "Increasing the rate would accelerate the infusion of incompatible blood, which could lead to disseminated intravascular coagulation, renal failure, or death. This is contraindicated."
+      }
+    },
+    "category": "Physiological Integrity",
+    "difficulty": 2,
+    "topics": ["blood transfusion", "transfusion reactions"]
+  },
+  {
+    "id": "phys-004",
+    "stem": "A nurse is assessing a client with suspected appendicitis. Which finding is most consistent with this condition?",
+    "options": [
+      {"key": "A", "text": "Diffuse abdominal pain that improves after eating"},
+      {"key": "B", "text": "Pain that begins periumbilically and localizes to the right lower quadrant"},
+      {"key": "C", "text": "Left upper quadrant pain that radiates to the left shoulder"},
+      {"key": "D", "text": "Epigastric pain that worsens when lying flat"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "Classic appendicitis presents with pain that initially begins in the periumbilical region (due to visceral nerve stimulation) and then migrates to McBurney's point in the right lower quadrant as inflammation progresses to involve the parietal peritoneum. This pattern is a hallmark finding.",
+      "wrongByKey": {
+        "A": "Diffuse abdominal pain that improves after eating is more consistent with a duodenal ulcer, where food buffers gastric acid. Appendicitis pain does not improve with eating and becomes more localized over time.",
+        "C": "Left upper quadrant pain radiating to the left shoulder (Kehr's sign) suggests splenic injury or irritation of the left hemidiaphragm, not appendicitis. The appendix is located in the right lower quadrant.",
+        "D": "Epigastric pain that worsens when lying flat is more suggestive of gastroesophageal reflux disease or pancreatitis. Appendicitis pain localizes to the right lower quadrant, not the epigastrium."
+      }
+    },
+    "category": "Physiological Integrity",
+    "difficulty": 1,
+    "topics": ["appendicitis", "abdominal assessment"]
+  },
+  {
+    "id": "phys-005",
+    "stem": "A nurse is providing care for a client with a chest tube connected to a water-seal drainage system. Which observation requires immediate intervention?",
+    "options": [
+      {"key": "A", "text": "Gentle tidaling in the water-seal chamber during respiration"},
+      {"key": "B", "text": "Continuous vigorous bubbling in the water-seal chamber"},
+      {"key": "C", "text": "Approximately 50 mL of serous drainage collected over the past 8 hours"},
+      {"key": "D", "text": "The drainage system is positioned below the level of the chest"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "Continuous vigorous bubbling in the water-seal chamber indicates an air leak in the system. This could be from a loose connection, a crack in the drainage unit, or a leak at the chest tube insertion site. The nurse must systematically check all connections and the insertion site to locate and resolve the leak.",
+      "wrongByKey": {
+        "A": "Gentle tidaling (fluctuation of water level) in the water-seal chamber during respiration is a normal finding that confirms the chest tube is patent and properly positioned in the pleural space. Absence of tidaling may indicate a problem.",
+        "C": "Fifty milliliters of serous drainage over 8 hours is within an acceptable range for chest tube output. The nurse should monitor the amount, color, and consistency, but this does not require immediate intervention.",
+        "D": "Keeping the drainage system below the level of the chest is correct practice. Gravity assists drainage, and elevation above the chest could cause fluid to flow back into the pleural space."
+      }
+    },
+    "category": "Physiological Integrity",
+    "difficulty": 3,
+    "topics": ["chest tubes", "respiratory care"]
+  },
+  {
+    "id": "pharm-001",
+    "stem": "A nurse is preparing to administer digoxin to a client. Which assessment finding should cause the nurse to withhold the medication and notify the provider?",
+    "options": [
+      {"key": "A", "text": "Apical heart rate of 56 beats per minute"},
+      {"key": "B", "text": "Blood pressure of 130/82 mmHg"},
+      {"key": "C", "text": "Respiratory rate of 18 breaths per minute"},
+      {"key": "D", "text": "Temperature of 37.0 degrees Celsius"}
+    ],
+    "correctKey": "A",
+    "rationales": {
+      "correct": "Digoxin decreases heart rate by slowing conduction through the atrioventricular node. The nurse should withhold digoxin and notify the provider when the apical heart rate is below 60 beats per minute in an adult, as administering the drug could cause further bradycardia and potentially dangerous dysrhythmias.",
+      "wrongByKey": {
+        "B": "A blood pressure of 130/82 mmHg is within acceptable limits and does not indicate a need to withhold digoxin. Digoxin primarily affects heart rate and contractility rather than blood pressure directly.",
+        "C": "A respiratory rate of 18 breaths per minute is normal and is not a contraindication for digoxin administration. Respiratory rate is not a primary assessment parameter for digoxin administration.",
+        "D": "A temperature of 37.0 degrees Celsius (98.6 degrees Fahrenheit) is normal body temperature and has no bearing on the decision to administer or withhold digoxin."
+      }
+    },
+    "category": "Pharmacology",
+    "difficulty": 1,
+    "topics": ["cardiac glycosides", "digoxin"]
+  },
+  {
+    "id": "pharm-002",
+    "stem": "A nurse is educating a client who has been prescribed warfarin for atrial fibrillation. Which statement by the client indicates understanding of the medication?",
+    "options": [
+      {"key": "A", "text": "I should take aspirin whenever I have a headache while on this medication."},
+      {"key": "B", "text": "I will have regular blood tests to monitor my INR levels."},
+      {"key": "C", "text": "I can eat as many green leafy vegetables as I want."},
+      {"key": "D", "text": "I will stop the medication once I feel better."}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "Warfarin requires regular monitoring of the International Normalized Ratio (INR) to ensure the therapeutic level is maintained (typically 2.0 to 3.0 for atrial fibrillation) and to prevent bleeding complications. This statement shows the client understands the need for ongoing monitoring.",
+      "wrongByKey": {
+        "A": "Aspirin has antiplatelet properties and can potentiate the anticoagulant effect of warfarin, significantly increasing the risk of bleeding. The client should avoid aspirin and consult their provider before taking any over-the-counter medications.",
+        "C": "Green leafy vegetables are high in vitamin K, which counteracts warfarin's anticoagulant effect. The client should maintain consistent vitamin K intake rather than eating unlimited amounts, as large fluctuations can cause unpredictable INR changes.",
+        "D": "Warfarin for atrial fibrillation is typically a long-term or lifelong medication. Stopping warfarin without provider guidance increases the risk of stroke from blood clots forming in the atria. The client should never discontinue without medical instruction."
+      }
+    },
+    "category": "Pharmacology",
+    "difficulty": 2,
+    "topics": ["anticoagulants", "warfarin"]
+  },
+  {
+    "id": "pharm-003",
+    "stem": "A client is receiving intravenous vancomycin. Which adverse effect should the nurse monitor for most closely?",
+    "options": [
+      {"key": "A", "text": "Hypoglycemia"},
+      {"key": "B", "text": "Red man syndrome characterized by flushing and rash on the upper body"},
+      {"key": "C", "text": "Weight gain from fluid retention"},
+      {"key": "D", "text": "Increased appetite and insomnia"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "Red man syndrome is a well-known adverse reaction to vancomycin caused by histamine release when the drug is infused too rapidly. It presents with flushing, erythematous rash on the face, neck, and upper torso, and sometimes hypotension. The nurse should infuse vancomycin over at least 60 minutes to prevent this reaction.",
+      "wrongByKey": {
+        "A": "Hypoglycemia is not an adverse effect of vancomycin. Blood glucose changes are associated with medications such as insulin, sulfonylureas, and certain fluoroquinolones, not glycopeptide antibiotics.",
+        "C": "Weight gain from fluid retention is not a characteristic adverse effect of vancomycin. This is more commonly associated with corticosteroids, certain antihypertensives, or nonsteroidal anti-inflammatory drugs.",
+        "D": "Increased appetite and insomnia are side effects associated with corticosteroids, not vancomycin. Vancomycin's primary adverse effects include nephrotoxicity, ototoxicity, and red man syndrome."
+      }
+    },
+    "category": "Pharmacology",
+    "difficulty": 2,
+    "topics": ["antibiotics", "vancomycin"]
+  },
+  {
+    "id": "pharm-004",
+    "stem": "A nurse is caring for a client who is receiving a heparin infusion. Which laboratory value should the nurse monitor to evaluate the therapeutic effectiveness of the medication?",
+    "options": [
+      {"key": "A", "text": "Prothrombin time (PT)"},
+      {"key": "B", "text": "Activated partial thromboplastin time (aPTT)"},
+      {"key": "C", "text": "Platelet count only"},
+      {"key": "D", "text": "Hemoglobin A1C"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "The activated partial thromboplastin time (aPTT) is the laboratory test used to monitor the therapeutic effectiveness of unfractionated heparin. The target aPTT is typically 1.5 to 2.5 times the normal control value. This ensures adequate anticoagulation while minimizing bleeding risk.",
+      "wrongByKey": {
+        "A": "Prothrombin time (PT) and its standardized form, the International Normalized Ratio (INR), are used to monitor warfarin therapy, not heparin. PT measures the extrinsic and common coagulation pathways, whereas heparin primarily affects the intrinsic pathway.",
+        "C": "While monitoring platelet count is important to detect heparin-induced thrombocytopenia (HIT), it does not evaluate the therapeutic effectiveness of anticoagulation. Platelet count alone does not reflect the anticoagulant effect.",
+        "D": "Hemoglobin A1C measures average blood glucose levels over 2 to 3 months and is used in diabetes management. It has no relevance to heparin therapy or anticoagulation monitoring."
+      }
+    },
+    "category": "Pharmacology",
+    "difficulty": 1,
+    "topics": ["anticoagulants", "heparin"]
+  },
+  {
+    "id": "pharm-005",
+    "stem": "A client is prescribed metformin for type 2 diabetes mellitus. Which instruction should the nurse include in the teaching?",
+    "options": [
+      {"key": "A", "text": "Take the medication on an empty stomach for best absorption"},
+      {"key": "B", "text": "Report symptoms of muscle pain, weakness, or difficulty breathing to the provider"},
+      {"key": "C", "text": "Expect significant weight gain as a common side effect"},
+      {"key": "D", "text": "Increase alcohol intake to enhance the medication's effect"}
+    ],
+    "correctKey": "B",
+    "rationales": {
+      "correct": "Muscle pain, weakness, and difficulty breathing can be early signs of lactic acidosis, a rare but potentially fatal adverse effect of metformin. Clients should be educated to report these symptoms promptly so that metformin can be evaluated and potentially discontinued.",
+      "wrongByKey": {
+        "A": "Metformin should be taken with meals to reduce gastrointestinal side effects such as nausea, diarrhea, and abdominal discomfort. Taking it on an empty stomach increases the likelihood of these adverse effects.",
+        "C": "Metformin is generally weight-neutral or associated with modest weight loss, unlike many other diabetes medications such as sulfonylureas or insulin. Significant weight gain is not an expected effect of metformin.",
+        "D": "Alcohol should be limited or avoided while taking metformin because alcohol increases the risk of lactic acidosis. Both alcohol and metformin affect lactate metabolism, and their combination can be dangerous."
+      }
+    },
+    "category": "Pharmacology",
+    "difficulty": 2,
+    "topics": ["antidiabetics", "metformin"]
+  }
+]

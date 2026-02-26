@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="description" content="Daily NCLEX study app with practice questions and progress tracking">
+  <title>NCLEX Daily Study</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+</head>
+<body>
+  <div id="app">
+    <header class="app-header" role="banner">
+      <h1 class="app-title">NCLEX Daily Study</h1>
+    </header>
+
+    <main class="app-main" role="main">
+      <!-- Home View -->
+      <section id="home" class="view" aria-label="Home">
+        <div class="card hero-card">
+          <h2>Welcome Back!</h2>
+          <div class="streak-display" aria-live="polite">
+            <span class="streak-icon" aria-hidden="true">🔥</span>
+            <span id="home-streak" class="streak-count">0 day streak</span>
+          </div>
+          <p id="home-accuracy" class="accuracy-text">Start studying to track your progress</p>
+          <p id="home-daily-count" class="daily-count">0 / 10 questions today</p>
+          <button id="start-session-btn" class="btn btn-primary" aria-label="Start today's study session">
+            Start Today's Session
+          </button>
+        </div>
+        <div class="card info-card">
+          <h3>How It Works</h3>
+          <ul>
+            <li>Answer 10 questions daily</li>
+            <li>Get instant feedback with rationales</li>
+            <li>Track your streak and accuracy</li>
+            <li>Study across all NCLEX categories</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Question View -->
+      <section id="question" class="view hidden" aria-label="Question" aria-live="polite">
+        <div class="question-header">
+          <span id="question-counter" class="question-counter">Question 1 of 10</span>
+          <span id="question-category" class="question-category"></span>
+        </div>
+        <div class="card question-card">
+          <p id="question-stem" class="question-stem"></p>
+        </div>
+        <div id="options-container" class="options-container" role="radiogroup" aria-label="Answer options">
+        </div>
+        <button id="submit-answer-btn" class="btn btn-primary hidden" disabled aria-label="Submit your answer">
+          Submit Answer
+        </button>
+      </section>
+
+      <!-- Rationale View -->
+      <section id="rationale" class="view hidden" aria-label="Answer Explanation" aria-live="polite">
+        <div id="result-banner" class="result-banner" role="alert">
+        </div>
+        <div class="card rationale-card">
+          <h3>Correct Answer Rationale</h3>
+          <p id="correct-rationale" class="rationale-text correct-rationale-text"></p>
+        </div>
+        <div id="wrong-rationales-container" class="wrong-rationales-container">
+        </div>
+        <button id="next-question-btn" class="btn btn-primary">Next Question</button>
+      </section>
+
+      <!-- Results View (end of session) -->
+      <section id="results" class="view hidden" aria-label="Session Results">
+        <div class="card results-card">
+          <h2>Session Complete!</h2>
+          <div id="session-score" class="session-score" aria-live="polite"></div>
+          <div id="session-breakdown" class="session-breakdown"></div>
+          <button id="results-home-btn" class="btn btn-primary">Back to Home</button>
+        </div>
+      </section>
+
+      <!-- Stats View -->
+      <section id="stats" class="view hidden" aria-label="Statistics">
+        <h2 class="view-title">Your Statistics</h2>
+        <div class="card stats-card">
+          <h3>Study Streak</h3>
+          <div class="stat-value" aria-live="polite">
+            <span class="streak-icon" aria-hidden="true">🔥</span>
+            <span id="stats-streak">0 days</span>
+          </div>
+        </div>
+        <div class="card stats-card">
+          <h3>Overall Accuracy</h3>
+          <div class="stat-value" aria-live="polite">
+            <span id="stats-accuracy">0%</span>
+            <span id="stats-total-questions" class="stat-subtitle">0 questions answered</span>
+          </div>
+        </div>
+        <div class="card stats-card">
+          <h3>Category Breakdown</h3>
+          <div id="category-breakdown" class="category-breakdown" aria-live="polite">
+            <p class="empty-state">No data yet. Start studying!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Settings View -->
+      <section id="settings" class="view hidden" aria-label="Settings">
+        <h2 class="view-title">Settings</h2>
+        <div class="card settings-card">
+          <h3>Subscription</h3>
+          <div class="setting-row">
+            <div>
+              <p class="setting-label">Premium Mode</p>
+              <p class="setting-description">Unlock unlimited daily questions</p>
+            </div>
+            <button id="premium-toggle" class="toggle-btn" role="switch" aria-checked="false" aria-label="Toggle premium mode">
+              <span class="toggle-track">
+                <span class="toggle-thumb"></span>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div class="card settings-card">
+          <h3>Data</h3>
+          <div class="setting-row">
+            <div>
+              <p class="setting-label">Reset All Data</p>
+              <p class="setting-description">Clear all progress, streaks, and settings</p>
+            </div>
+            <button id="reset-data-btn" class="btn btn-danger" aria-label="Reset all data">Reset</button>
+          </div>
+        </div>
+        <div class="card settings-card">
+          <h3>About</h3>
+          <p class="setting-description">NCLEX Daily Study App v1.0</p>
+          <p class="setting-description">A free study tool for nursing exam preparation.</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Navigation -->
+    <nav class="bottom-nav" role="navigation" aria-label="Main navigation">
+      <a href="#home" class="nav-item active" aria-label="Home" data-view="home">
+        <span class="nav-icon" aria-hidden="true">🏠</span>
+        <span class="nav-label">Home</span>
+      </a>
+      <a href="#question" class="nav-item" aria-label="Study" data-view="question">
+        <span class="nav-icon" aria-hidden="true">📝</span>
+        <span class="nav-label">Study</span>
+      </a>
+      <a href="#stats" class="nav-item" aria-label="Statistics" data-view="stats">
+        <span class="nav-icon" aria-hidden="true">📊</span>
+        <span class="nav-label">Stats</span>
+      </a>
+      <a href="#settings" class="nav-item" aria-label="Settings" data-view="settings">
+        <span class="nav-icon" aria-hidden="true">⚙️</span>
+        <span class="nav-label">Settings</span>
+      </a>
+    </nav>
+
+    <!-- Footer -->
+    <footer class="app-footer" role="contentinfo">
+      <p class="disclaimer">Not affiliated with or endorsed by NCSBN.</p>
+    </footer>
+  </div>
+
+  <!-- Confirmation Dialog -->
+  <div id="confirm-dialog" class="dialog-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-dialog-title">
+    <div class="dialog-content">
+      <h3 id="confirm-dialog-title">Confirm Action</h3>
+      <p id="confirm-dialog-message"></p>
+      <div class="dialog-actions">
+        <button id="confirm-cancel-btn" class="btn btn-secondary">Cancel</button>
+        <button id="confirm-ok-btn" class="btn btn-danger">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Daily Limit Message -->
+  <div id="limit-message" class="dialog-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="limit-title">
+    <div class="dialog-content">
+      <h3 id="limit-title">Daily Limit Reached</h3>
+      <p>You've completed your 10 questions for today. Come back tomorrow to continue your streak!</p>
+      <p class="upgrade-hint">Toggle Premium in Settings for unlimited questions.</p>
+      <div class="dialog-actions">
+        <button id="limit-ok-btn" class="btn btn-primary">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/storage.js" defer></script>
+  <script src="js/subscription.js" defer></script>
+  <script src="js/progress.js" defer></script>
+  <script src="js/questionEngine.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
